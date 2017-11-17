@@ -1,12 +1,12 @@
 Policy rules format is XML:
-\<rules\>
-    \<rule ruleNumber="_n_"\>
-        <federate>_federate name_</federate>
-        <entity>_entity ID _</entity>
-        <objectName>_object class name_</objectName>
-        <attribute>_attribute name _</attribute>
-    </rule>
-</rules>
+\<rules\>  
+    \<rule ruleNumber="_n_"\>  
+        \<federate\>_federate name_\</federate\>  
+        \<entity\>_entity ID _\</entity\>  
+        \<objectName\>_object class name_\</objectName\>  
+        \<attribute\>_attribute name_\</attribute\>  
+    \</rule\>  
+\</rules\>  
 
 Note that <objectName> is overloaded to be either object class name or entity class name.
 
