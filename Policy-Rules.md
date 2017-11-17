@@ -1,6 +1,6 @@
 Policy rules format is XML:
-<rules>
-    <rule ruleNumber="_n_">
+\<rules\>
+    \<rule ruleNumber="_n_"\>
         <federate>_federate name_</federate>
         <entity>_entity ID _</entity>
         <objectName>_object class name_</objectName>
