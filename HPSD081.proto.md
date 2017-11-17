@@ -6,4 +6,4 @@ The one used in this project has been reformatted to proto3 by:
 * Remove all 'required' and 'optional' statements (moved to comments so they show in Intellisense)
 * Added in c# namespace reference
 
-HPSD081.proto
+[HPSD081.proto](https://github.com/hugocurran/Guard-Emulator/blob/master/HPSD/HPSD081.proto)
