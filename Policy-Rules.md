@@ -1,4 +1,5 @@
 Policy rules format is XML:
+
 \<rules\>  
     \<rule ruleNumber="_n_"\>  
         \<federate\>_federate name_\</federate\>  
@@ -8,26 +9,27 @@ Policy rules format is XML:
     \</rule\>  
 \</rules\>  
 
-Note that <objectName> is overloaded to be either object class name or entity class name.
+Note that \<objectName\> is overloaded to be either object class name or entity class name.
 
 Examples:
-<rules>
-    <rule ruleNumber="1">
-        <federate>CGF</federate>
-        <entity>*</entity>
-        <objectName>HLArootObject.BaseEntity.PhysicalEntity.Aircraft</objectName>
-        <attribute>PowerOn</attribute>
-    </rule>
-    <rule ruleNumber="2">
-        <federate>CGF</federate>
-        <entity>*</entity>
-        <objectName>HLArootObject.BaseEntity.PhysicalEntity.Aircraft</objectName>
-        <attribute>Marking</attribute>
-    </rule>
-    <rule ruleNumber="3">
-        <federate>CGF</federate>
-        <entity>*</entity>
-        <objectName>HLAinteractionRoot.Detonation</objectName>
-        <attribute>*</attribute>
-    </rule>
-</rules>
+
+\<rules\>  
+    \<rule ruleNumber="1"\>  
+       \<federate\>CGF\</federate\>  
+        \<entity\>*\</entity\>  
+        \<objectName\>HLArootObject.BaseEntity.PhysicalEntity.Aircraft\</objectName\>  
+        \<attribute\>PowerOn\</attribute\>  
+    \</rule\>  
+    \<rule ruleNumber="2"\>  
+        \<federate\>CGF\</federate\>  
+        \<entity\>*\</entity\>  
+        \<objectName\>HLArootObject.BaseEntity.PhysicalEntity.Aircraft\</objectName\>  
+        \<attribute\>Marking\</attribute\>  
+    \</rule\>  
+    \<rule ruleNumber="3"\>  
+        \<federate\>CGF\</federate\>  
+        \<entity\>*\</entity\>  
+        \<objectName\>HLAinteractionRoot.Detonation\</objectName\>  
+        \<attribute\>*\</attribute\>  
+    \</rule\>  
+\</rules\>  
