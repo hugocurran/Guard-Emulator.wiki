@@ -20,21 +20,21 @@ The Deploy document must:
 1. Each path through the guard (export and import) has a separate policy.
 2. The guard uses XML to express the policy.  The general format is:
 
-`    <policyName>`
+      <policyName>
 
-	`<rule ruleNumber=n>`
+	   <rule ruleNumber=n>
 
-	       `<federate>name</federate>`
+	       <federate>name</federate>
 
-		`<entity>entityID</entity>`
+		<entity>entityID</entity>
 
-		`<object>object.class.name</object>`
+		<object>object.class.name</object>
 
-		`<attribute>attribute name</attribute>`
+		<attribute>attribute name</attribute>
 
-	`</rule>`
+	   </rule>
 
-    `</policyName>`
+      </policyName>
 
 All elements of a rule must contain a value; if the value is unknown then the value is '*' which is a generic wildcard.  The treatment of the wildcard depends 
 upon the message type being processed (see below).
